@@ -111,3 +111,8 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+<img width="196" height="438" alt="image1" src="https://github.com/user-attachments/assets/dc76be17-5a0f-475e-bcca-6bf00443a6df" />
+<img width="197" height="440" alt="Screenshot 2026-12-18 183035" src="https://github.com/user-attachments/assets/9454aa82-ee48-4558-8fe8-3956b81c4f50" />
+<img width="197" height="440" alt="Screenshot 2026-12-18 183003" src="https://github.com/user-attachments/assets/34a66674-7598-43e8-900b-12fd0bf9491b" />
+<img width="197" height="437" alt="Screenshot 2026-12-18 182926" src="https://github.com/user-attachments/assets/4e22d820-c082-44b9-b703-66df05d0a9d6" />
+
