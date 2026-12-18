@@ -1,0 +1,27 @@
+
+{
+  "welcome": "Welcome",
+  "english": "English",
+  "loginSubtitle": "Please enter your credentials",
+  "email": "Email Address",
+  "password": "Password",
+  "submit": "Submit",
+  "popularMovies": "Popular Movies",
+  "logout": "Logout",
+  "loading": "Loading movies...",
+  "errorLoadingMovies": "Unable to load movies",
+  "retry": "Retry",
+  "showPassword": "Show",
+  "hidePassword": "Hide",
+  "noImage": "No Image",
+  "validation": {
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email address",
+    "passwordRequired": "Password is required",
+    "passwordLength": "Password must be between 8 and 15 characters",
+    "passwordUppercase": "Password must contain at least one uppercase letter",
+    "passwordLowercase": "Password must contain at least one lowercase letter",
+    "passwordNumber": "Password must contain at least one number",
+    "passwordSpecial": "Password must contain at least one special character"
+  }
+}
